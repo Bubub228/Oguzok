@@ -1,0 +1,150 @@
+﻿@model IEnumerable<OguzokShop.Models.UserProduct>
+@{
+    ViewData["Title"] = "Личный кабинет";
+    var user = ViewBag.User as OguzokShop.Models.ApplicationUser;
+}
+
+<div class="account-page-wrapper">
+    <div class="ux-glass-card profile-central-card">
+        
+        <div class="profile-header">
+            @* Клик по этому контейнеру вызовет окно выбора файла *@
+            <div class="avatar-container" id="drop-zone">
+                <div class="avatar-ring" onclick="document.getElementById('file-input').click()">
+                    <img src="@($"/avatars/{user.Id}.jpg?t={DateTime.Now.Ticks}")" 
+                         onerror="this.src='https://ui-avatars.com/api/?name=@user.UserName&background=8b5cf6&color=fff&size=200'"
+                         id="user-avatar" class="user-avatar-img" />
+                    <div class="upload-overlay"><i class="bi bi-camera-fill"></i></div>
+                </div>
+                @* Скрытый инпут для выбора файла *@
+                <input type="file" id="file-input" hidden accept="image/*">
+            </div>
+            
+            <h2 class="user-name">@user.UserName</h2>
+            @if (User.IsInRole("Admin"))
+            {
+                <div class="admin-badge">
+                    <i class="bi bi-shield-check"></i> АДМИНИСТРАТОР
+                </div>
+            }
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="actions-section">
+            <div class="balance-block">
+                <span class="label">Доступный баланс</span>
+                <div class="price-row">
+                    <span class="currency">₽</span>
+                    <h1 class="amount-value" id="balance-value">@user.Balance.ToString("N0")</h1>
+                </div>
+            </div>
+
+            <div class="controls-stack">
+                <div class="recharge-form">
+                    <div class="input-group">
+                        <input type="number" class="balance-input" placeholder="Сумма пополнения" min="10" />
+                        <button type="button" class="btn-add"><i class="bi bi-plus-lg"></i></button>
+                    </div>
+                </div>
+
+                <a href="/Shop/History" class="btn-history-link">
+                    <i class="bi bi-clock-history"></i>
+                    <span>История покупок</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* Твои стили остаются без изменений */
+    :root { --accent: #8b5cf6; --bg-dark: #070c10; --glass-border: rgba(255, 255, 255, 0.08); --input-bg: rgba(255, 255, 255, 0.03); }
+    .account-page-wrapper { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: var(--bg-dark); background: radial-gradient(circle at center, rgba(139, 92, 246, 0.15) 0%, var(--bg-dark) 75%); padding: 20px; font-family: 'Inter', sans-serif; }
+    .profile-central-card { width: 100%; max-width: 400px; background: rgba(15, 15, 20, 0.7); backdrop-filter: blur(25px); border: 1px solid var(--glass-border); border-radius: 32px; padding: 40px; text-align: center; }
+    .avatar-ring { width: 110px; height: 110px; margin: 0 auto 15px; padding: 4px; background: linear-gradient(45deg, var(--accent), #3b82f6); border-radius: 50%; position: relative; cursor: pointer; }
+    .user-avatar-img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; border: 3px solid #0f0f14; }
+    .upload-overlay { position: absolute; inset: 0; background: rgba(0,0,0,0.4); border-radius: 50%; display: flex; align-items: center; justify-content: center; opacity: 0; transition: 0.3s; color: white; }
+    .avatar-ring:hover .upload-overlay { opacity: 1; }
+    .user-name { color: white; margin: 10px 0 5px; font-weight: 800; font-size: 1.6rem; }
+    .admin-badge { background: var(--accent); color: white; font-size: 10px; font-weight: 800; padding: 4px 12px; border-radius: 20px; display: inline-block; margin-bottom: 5px; }
+    .divider { height: 1px; background: var(--glass-border); margin: 30px 0; }
+    .label { color: #71717a; font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px; }
+    .price-row { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 10px 0 30px; }
+    .currency { color: var(--accent); font-size: 1.5rem; font-weight: 800; }
+    .amount-value { color: white; font-size: 2.8rem; font-weight: 900; margin: 0; letter-spacing: -1px; word-break: break-all; }
+    .controls-stack { display: flex; flex-direction: column; gap: 12px; }
+    .input-group { display: flex; gap: 10px; background: var(--input-bg); padding: 6px; border-radius: 16px; border: 1px solid var(--glass-border); height: 56px; box-sizing: border-box; }
+    .input-group input { flex: 1; background: transparent; border: none; color: white; padding-left: 15px; outline: none; font-weight: 600; }
+    .btn-add { background: var(--accent); color: white; border: none; width: 44px; height: 44px; border-radius: 12px; cursor: pointer; transition: 0.3s; display: flex; align-items: center; justify-content: center; }
+    .btn-history-link { display: flex; align-items: center; justify-content: center; gap: 10px; height: 56px; background: rgba(139, 92, 246, 0.08); color: var(--accent); text-decoration: none; border-radius: 16px; font-weight: 700; font-size: 14px; transition: 0.3s ease; border: 1px solid rgba(139, 92, 246, 0.2); }
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    // --- Логика Аватарки ---
+    const fileInput = document.getElementById('file-input');
+    const userAvatar = document.getElementById('user-avatar');
+
+    if (fileInput) {
+        fileInput.addEventListener('change', function () {
+            const file = this.files[0];
+            if (!file) return;
+
+            const formData = new FormData();
+            formData.append('avatar', file);
+
+            fetch('/Account/UpdateAvatar', {
+                method: 'POST',
+                body: formData
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) {
+                    // Обновляем картинку на странице (добавляем таймштамп для обхода кэша)
+                    userAvatar.src = userAvatar.src.split('?')[0] + '?t=' + new Date().getTime();
+                } else {
+                    alert(data.message || 'Ошибка при загрузке фото');
+                }
+            })
+            .catch(err => alert('Ошибка при связи с сервером'));
+        });
+    }
+
+    // --- Логика Баланса ---
+    const btnAdd = document.querySelector('.btn-add');
+    const balanceInput = document.querySelector('.balance-input');
+    const balanceDisplay = document.getElementById('balance-value');
+
+    if (btnAdd) {
+        btnAdd.addEventListener('click', function (e) {
+            e.preventDefault();
+            const amount = parseFloat(balanceInput.value);
+            if (isNaN(amount) || amount <= 0) {
+                alert('Введите сумму');
+                return;
+            }
+
+            const params = new URLSearchParams();
+            params.append('userId', "@user.Id");
+            params.append('amount', amount);
+
+            fetch('/Account/AddBalance', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                body: params
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) {
+                    balanceDisplay.textContent = new Intl.NumberFormat('ru-RU').format(data.newBalance);
+                    balanceInput.value = '';
+                } else {
+                    alert(data.message);
+                }
+            })
+            .catch(() => alert('Ошибка соединения'));
+        });
+    }
+});
+</script>

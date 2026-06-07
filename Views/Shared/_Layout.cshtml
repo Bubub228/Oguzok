@@ -1,0 +1,224 @@
+﻿@using Microsoft.AspNetCore.Identity
+@using OguzokShop.Models
+@inject UserManager<ApplicationUser> UserManager
+@inject SignInManager<ApplicationUser> SignInManager
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - OguzokShop</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <style>
+        :root {
+            --bg-color: #070c10;
+            --card-bg: #0d141c;
+            --card-border: rgba(139, 92, 246, 0.2);
+            --accent: #8b5cf6;
+            --accent-glow: rgba(139, 92, 246, 0.4);
+            --text-muted: #9ca3af;
+        }
+
+        html, body {
+            margin: 0; padding: 0; width: 100%; height: 100%;
+            background-color: var(--bg-color) !important; 
+            color: white; font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .wrapper { display: flex; flex-direction: column; min-height: 100vh; }
+
+        .container-custom {
+            width: 90%; max-width: 1200px; margin: 0 auto;
+            display: flex; justify-content: space-between; align-items: center;
+        }
+
+        /* --- ХЕДЕР --- */
+        header {
+            position: fixed; top: 0; left: 0; right: 0; height: 75px;
+            background: rgba(7, 12, 16, 0.8); backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            z-index: 1000; display: flex; align-items: center;
+        }
+
+        .header-left, .header-right { display: flex; align-items: center; gap: 25px; }
+
+        .logo { font-size: 24px; font-weight: 800; text-decoration: none; color: #fff; letter-spacing: -1px; }
+        .logo span { color: var(--accent); }
+
+        .nav-main { display: flex; gap: 20px; align-items: center; }
+        .nav-main a { color: var(--text-muted); text-decoration: none; font-size: 14px; font-weight: 600; transition: 0.3s; }
+        .nav-main a:hover { color: var(--accent); }
+        .nav-admin-link { color: var(--accent) !important; }
+
+        /* --- БАЛАНС И ПРОФИЛЬ --- */
+        .balance-badge {
+            background: rgba(139, 92, 246, 0.1); border: 1px solid var(--card-border);
+            padding: 8px 16px; border-radius: 12px; color: #a78bfa; font-weight: 800;
+            display: flex; align-items: center; gap: 8px; font-size: 14px;
+        }
+
+        .nav-profile-container { position: relative; }
+
+        .profile-trigger {
+            display: flex; align-items: center; gap: 12px; cursor: pointer;
+            padding: 6px 12px; border-radius: 14px; transition: 0.2s;
+        }
+        .profile-trigger:hover { background: rgba(255, 255, 255, 0.05); }
+
+        .nav-avatar { width: 35px; height: 35px; border-radius: 50%; border: 2px solid var(--accent); object-fit: cover; }
+
+        /* ИСПРАВЛЕНИЕ ТЕНИ И ВЫХОДА ЗА РАМКИ */
+        .profile-dropdown {
+            position: absolute; top: calc(100% + 12px); right: 0;
+            width: 220px; background: rgba(13, 20, 28, 0.98); 
+            border: 1px solid var(--card-border); border-radius: 20px;
+            padding: 8px; display: none; flex-direction: column;
+            overflow: hidden; 
+            box-shadow: 0 15px 35px rgba(0,0,0,0.6); z-index: 1100;
+            backdrop-filter: blur(20px); animation: fadeInDown 0.2s ease;
+        }
+
+        .profile-dropdown.active { display: flex; }
+
+        .dropdown-item {
+            display: flex; align-items: center; gap: 12px; padding: 12px 14px;
+            color: white; text-decoration: none; font-size: 14px; font-weight: 600;
+            border-radius: 12px; transition: 0.2s; background: transparent; border: none;
+            width: 100%; text-align: left; cursor: pointer;
+        }
+        .dropdown-item:hover { background: rgba(139, 92, 246, 0.1); color: var(--accent); }
+        .dropdown-item i { font-size: 1.1rem; color: var(--accent); }
+        .dropdown-item.text-danger { color: #ef4444; }
+        .dropdown-item.text-danger i { color: #ef4444; }
+
+        .dropdown-divider { height: 1px; background: rgba(255,255,255,0.05); margin: 6px 0; }
+
+        /* ФИКС ОШИБКИ CS0103 */
+        @@keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* --- ОСНОВНОЙ КОНТЕНТ --- */
+        main { flex: 1; padding-top: 75px; }
+
+        /* --- ФУТЕР --- */
+        footer {
+            background: #04070a; padding: 60px 0;
+            border-top: 1px solid rgba(255,255,255,0.03); margin-top: auto;
+        }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; }
+        .footer-logo { font-size: 22px; font-weight: 800; color: #fff; margin-bottom: 15px; display: block; text-decoration: none; }
+        .footer-logo span { color: var(--accent); }
+        .footer-desc { color: var(--text-muted); font-size: 14px; line-height: 1.6; max-width: 300px; }
+        .footer-col h4 { color: #fff; font-size: 16px; margin-bottom: 20px; font-weight: 700; }
+        .footer-col a { display: block; color: var(--text-muted); text-decoration: none; margin-bottom: 12px; font-size: 14px; transition: 0.2s; }
+        .footer-col a:hover { color: var(--accent); }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <header>
+            <div class="container-custom">
+                <div class="header-left">
+                    <a href="/" class="logo">OGUZOK<span>SHOP</span></a>
+                    <nav class="nav-main">
+                        <a href="/Shop/Catalog">Каталог</a>
+                        <a href="/Home/FAQ">FAQ</a>
+                        @if (User.IsInRole("Admin"))
+                        {
+                            <a href="/Admin/Products" class="nav-admin-link">Управление</a>
+                        }
+                    </nav>
+                </div>
+
+                <div class="header-right">
+                    @if (User.Identity.IsAuthenticated)
+                    {
+                        var user = await UserManager.GetUserAsync(User);
+                        <div class="balance-badge">
+                            <i class="bi bi-wallet2"></i> 
+                            <span>@(user?.Balance.ToString("N0") ?? "0") ₽</span>
+                        </div>
+
+                        <div class="nav-profile-container">
+                            <div class="profile-trigger" onclick="toggleProfileMenu(event)">
+                                <img src="@($"/avatars/{user?.Id}.jpg?t={DateTime.Now.Ticks}")" 
+                                     onerror="this.src='https://ui-avatars.com/api/?name=@User.Identity.Name&background=8b5cf6&color=fff'" 
+                                     class="nav-avatar" />
+                                <div style="display:flex; flex-direction:column; line-height:1.2">
+                                    <span style="font-size:14px; font-weight:600">@User.Identity.Name</span>
+                                    <span style="font-size:10px; color:var(--accent); font-weight:800; text-transform:uppercase;">
+                                        @(User.IsInRole("Admin") ? "Администратор" : "Покупатель")
+                                    </span>
+                                </div>
+                                <i class="bi bi-chevron-down" style="font-size: 10px; color: var(--text-muted)"></i>
+                            </div>
+
+                            <div class="profile-dropdown" id="profileDropdown">
+                                <a href="/Account/Profile" class="dropdown-item">
+                                    <i class="bi bi-person-circle"></i> <span>Профиль</span>
+                                </a>
+                                <a href="/Shop/History" class="dropdown-item">
+                                    <i class="bi bi-clock-history"></i> <span>История покупок</span>
+                                </a>
+                                <div class="dropdown-divider"></div>
+                                <form asp-controller="Account" asp-action="Logout" method="post" class="m-0">
+                                    <button type="submit" class="dropdown-item text-danger">
+                                        <i class="bi bi-box-arrow-right"></i> <span>Выйти</span>
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    }
+                    else
+                    {
+                        <a href="/Account/Login" style="background:var(--accent); color:white; padding:10px 24px; border-radius:12px; text-decoration:none; font-weight:700; font-size:14px;">Войти</a>
+                    }
+                </div>
+            </div>
+        </header>
+
+        <main>
+            @RenderBody()
+        </main>
+
+        <footer>
+            <div class="container-custom footer-grid">
+                <div class="footer-col">
+                    <a href="/" class="footer-logo">OGUZOK<span>SHOP</span></a>
+                    <p class="footer-desc">Лучшие решения для вашего комфорта в игре. Надежно, быстро, качественно.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Навигация</h4>
+                    <a href="/Shop/Catalog">Магазин</a>
+                    <a href="/Home/FAQ">FAQ</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Поддержка</h4>
+                    <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Telegram</a>
+                    <p class="footer-desc">support.oguzok@gmail.com</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        function toggleProfileMenu(event) {
+            event.stopPropagation();
+            document.getElementById('profileDropdown').classList.toggle('active');
+        }
+        window.onclick = function(event) {
+            const dropdown = document.getElementById('profileDropdown');
+            if (dropdown && dropdown.classList.contains('active') && !event.target.closest('.nav-profile-container')) {
+                dropdown.classList.remove('active');
+            }
+        }
+    </script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

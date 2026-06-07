@@ -1,0 +1,476 @@
+﻿@model OguzokShop.Models.Product
+@{
+    ViewData["Title"] = "Детали товара " + Model.Name;
+}
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+    :root {
+        --det-bg: #070c10;
+        --det-card: #0e161e;
+        --det-card-dark: #05080a;
+        --det-accent: #8b5cf6;
+        --det-accent-dim: rgba(139, 92, 246, 0.1);
+        --det-border: rgba(255, 255, 255, 0.05);
+        --det-text: #ffffff;
+        --det-text-muted: #abb2bf;
+        --det-star: #fbbf24;
+    }
+
+    body {
+        background-color: var(--det-bg);
+        color: var(--det-text);
+        font-family: 'Inter', sans-serif;
+    }
+
+    .det-wrapper { 
+        padding-top: 80px; 
+        padding-bottom: 60px; 
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    .det-container-centered {
+        width: 100%;
+        max-width: 1000px; 
+        margin: 0 auto;
+    }
+
+    .det-main-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr; 
+        gap: 30px;
+        align-items: start;
+        margin-bottom: 40px;
+    }
+
+    .det-img-box {
+        background: var(--det-card);
+        border: 1px solid var(--det-border);
+        border-radius: 24px;
+        padding: 15px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 440px; 
+    }
+
+    .product-image-container {
+        width: 100%;
+        height: 100%;
+        background: var(--det-card-dark);
+        border-radius: 16px;
+        overflow: hidden;
+        position: relative;
+    }
+
+    .product-image-zoom {
+        width: 100%;
+        height: 100%;
+        object-fit: cover; 
+        transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .product-image-container:hover .product-image-zoom {
+        transform: scale(1.1);
+    }
+
+    .det-info-box {
+        background: var(--det-card);
+        border: 1px solid var(--det-border);
+        border-radius: 20px;
+        padding: 30px;
+        min-height: 440px; 
+        display: flex;
+        flex-direction: column;
+    }
+
+    .det-title {
+        font-size: 32px;
+        font-weight: 800;
+        margin-top: 0;
+        margin-bottom: 10px;
+        letter-spacing: -0.5px;
+    }
+
+    .det-plans { margin: 20px 0; }
+    .det-plan-item {
+        background: var(--det-card-dark);
+        border: 1px solid rgba(255,255,255,0.08);
+        border-radius: 12px;
+        padding: 14px 20px;
+        margin-bottom: 10px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+    .det-plan-item:hover { border-color: var(--det-accent); }
+    .det-plan-item.active {
+        border-color: var(--det-accent);
+        background: var(--det-accent-dim);
+    }
+
+    .plan-days { font-weight: 600; color: #fff; }
+    .plan-price { font-weight: 800; color: var(--det-accent); font-size: 17px; }
+
+    .final-price-area { margin-top: auto; margin-bottom: 20px; }
+    .final-price-value { font-size: 38px; font-weight: 900; }
+
+    .det-buy-btn {
+        width: 100%;
+        background: var(--det-accent);
+        color: white;
+        border: none;
+        padding: 16px;
+        border-radius: 12px;
+        font-weight: 800;
+        font-size: 15px;
+        text-transform: uppercase;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    .det-buy-btn:hover { filter: brightness(1.2); transform: translateY(-2px); }
+
+    .det-tabs {
+        display: flex;
+        gap: 20px;
+        border-bottom: 1px solid var(--det-border);
+        margin-bottom: 25px;
+    }
+
+    .det-tab-btn {
+        background: none;
+        border: none;
+        color: var(--det-text-muted);
+        padding: 12px 5px;
+        font-weight: 700;
+        font-size: 14px;
+        cursor: pointer;
+        position: relative;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .det-tab-btn.active { color: #fff; }
+
+    .det-tab-btn.active::after {
+        content: '';
+        position: absolute;
+        bottom: -1px;
+        left: 0;
+        width: 100%;
+        height: 2px;
+        background: var(--det-accent);
+    }
+
+    .det-tab-content {
+        background: var(--det-card);
+        border-radius: 24px;
+        padding: 35px;
+        border: 1px solid var(--det-border);
+    }
+
+    .det-review-list {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .det-review-item {
+        background: var(--det-card-dark);
+        border: 1px solid var(--det-border);
+        border-radius: 12px;
+        padding: 20px;
+    }
+
+    .review-user-area {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 8px;
+    }
+
+    .user-name { font-weight: 700; color: #fff; }
+    .review-stars { color: var(--det-star); font-size: 14px; }
+    .review-text { color: var(--det-text-muted); margin: 0; font-size: 14px; line-height: 1.5; }
+
+    .btn-admin-delete {
+        background: rgba(239, 68, 68, 0.1);
+        border: 1px solid #ef4444;
+        color: #ef4444;
+        cursor: pointer;
+        padding: 4px 10px;
+        border-radius: 6px;
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+        margin-left: 10px;
+        transition: 0.2s;
+    }
+    .btn-admin-delete:hover { background: #ef4444; color: white; }
+
+    /* Добавлена пара стилей для полей ввода */
+    .det-review-input {
+        background: var(--det-card-dark);
+        border: 1px solid var(--det-border);
+        color: white;
+        border-radius: 10px;
+        padding: 15px;
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    @@media (max-width: 991px) {
+        .det-main-grid { grid-template-columns: 1fr; }
+        .det-img-box { height: 350px; }
+    }
+    /* Стили для интерактивных звезд */
+.star-rating-input i {
+    color: var(--det-text-muted);
+    transition: color 0.2s, transform 0.2s;
+}
+
+.star-rating-input i.active,
+.star-rating-input i:hover,
+.star-rating-input i:hover ~ i {
+    color: var(--det-star) !important;
+}
+
+/* Эффект при нажатии */
+.star-rating-input i:active {
+    transform: scale(1.2);
+}
+</style>
+
+<div class="det-wrapper">
+    <div class="det-container-centered">
+        
+        @if (TempData["Error"] != null)
+        {
+            <div class="alert alert-danger mb-4" style="background: rgba(239, 68, 68, 0.1); border: 1px solid #ef4444; color: #ef4444; border-radius: 12px; padding: 15px;">
+                @TempData["Error"]
+            </div>
+        }
+
+        <div class="det-main-grid">
+            <div class="det-left">
+                <div class="det-img-box">
+                    <div class="product-image-container">
+                        <img src="@Model.ImagePath" alt="@Model.Name" class="product-image-zoom" onerror="this.src='/img/no-image.png'">
+                    </div>
+                </div>
+            </div>
+
+            <div class="det-info-box det-right">
+                <h1 class="det-title">@Model.Name</h1>
+                
+                <div class="review-stars-container">
+                    @if (Model.Reviews != null && Model.Reviews.Any())
+                    {
+                        <div class="review-stars" style="color: var(--det-star); font-size: 14px;">
+                            @{
+                                double avgRating = Model.Reviews.Average(r => r.Rating);
+                                int roundedRating = (int)Math.Round(avgRating);
+                            }
+                            @for (int i = 1; i <= 5; i++)
+                            {
+                                <span style="color: @(i <= roundedRating ? "var(--det-star)" : "var(--det-text-muted)")">★</span>
+                            }
+                            <span style="color: var(--det-text-muted); margin-left: 8px;">@avgRating.ToString("F1")</span>
+                        </div>
+                    } 
+                    else { <p style="color: var(--det-text-muted); font-size: 14px;">Нет отзывов</p> }
+                </div>
+
+                <div class="det-plans">
+                    <div class="det-plan-item active" onclick="updateFinalPrice(@Model.Price1Day.ToString().Replace(",", "."), 1, this)">
+                        <span class="plan-days">На 1 день</span>
+                        <span class="plan-price">@Model.Price1Day ₽</span>
+                    </div>
+                    
+                    @if (Model.Price7Days > 0) {
+                        <div class="det-plan-item" onclick="updateFinalPrice(@Model.Price7Days.ToString().Replace(",", "."), 7, this)">
+                            <span class="plan-days">На 7 дней</span>
+                            <span class="plan-price">@Model.Price7Days ₽</span>
+                        </div>
+                    }
+
+                    @if (Model.Price30Days > 0) {
+                        <div class="det-plan-item" onclick="updateFinalPrice(@Model.Price30Days.ToString().Replace(",", "."), 30, this)">
+                            <span class="plan-days">На 30 дней</span>
+                            <span class="plan-price">@Model.Price30Days ₽</span>
+                        </div>
+                    }
+
+                    @if (Model.Price365Days > 0) {
+                        <div class="det-plan-item" onclick="updateFinalPrice(@Model.Price30Days.ToString().Replace(",", "."), 30, this)">
+                            <span class="plan-days">На 365 дней</span>
+                            <span class="plan-price">@Model.Price365Days ₽</span>
+                        </div>
+                    }
+                </div>
+
+                <div class="final-price-area">
+                    <span style="color: var(--det-text-muted); font-size: 14px;">Итого к оплате:</span>
+                    <div id="finalPriceDisplay" class="final-price-value">@Model.Price1Day.ToString("N0") ₽</div>
+                </div>
+
+                <form asp-controller="Shop" asp-action="Buy" method="post">
+                    <input type="hidden" name="productId" value="@Model.Id" />
+                    <input type="hidden" id="selectedDuration" name="duration" value="1" /> 
+                    <button type="submit" class="det-buy-btn">КУПИТЬ СЕЙЧАС</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="det-content-section mt-5">
+            <div class="det-tabs">
+                <button class="det-tab-btn active" onclick="openTab(event, 'description')">Описание товара</button>
+                <button class="det-tab-btn" onclick="openTab(event, 'reviews')">Отзывы покупателей (@(Model.Reviews?.Count ?? 0))</button>
+            </div>
+
+            <div id="description" class="det-tab-content">
+                <div style="color: var(--det-text-muted); line-height: 1.8; font-size: 15px;">
+                    @Html.Raw(Model.Description?.Replace("\n", "<br>"))
+                </div>
+            </div>
+
+            <div id="reviews" class="det-tab-content" style="display:none;">
+                <div class="det-review-list">
+                    @if(Model.Reviews != null && Model.Reviews.Any()) {
+                        @foreach(var review in Model.Reviews.OrderByDescending(r => r.DateCreated)) {
+                            <div class="det-review-item">
+                                <div class="review-user-area">
+                                    <div style="display:flex; align-items:center;">
+                                        <span class="user-name">@review.UserName</span>
+                                        @if (User.IsInRole("Admin")) {
+                                            <button onclick="deleteReview(@review.Id)" class="btn-admin-delete">
+                                                <i class="fas fa-trash-alt me-1"></i> Удалить
+                                            </button>
+                                        }
+                                    </div>
+                                    <div class="review-stars">
+                                        @string.Concat(Enumerable.Repeat("★", review.Rating))
+                                    </div>
+                                </div>
+                                <p class="review-text">@review.Text</p>
+                            </div>
+                        }
+                    } else {
+                        <p style="color:var(--det-text-muted);">Отзывов пока нет. Будьте первым!</p>
+                    }
+                </div>
+
+                @if(User.Identity.IsAuthenticated) {
+    <div class="mt-5" style="border-top: 1px solid var(--det-border); padding-top: 25px;">
+        <h4 style="margin-bottom: 20px;">Оставить отзыв</h4>
+        <form asp-action="AddReview" method="post" id="reviewForm">
+            <input type="hidden" name="ProductId" value="@Model.Id" />
+            
+            <input type="hidden" name="Rating" id="selectedRatingValue" value="5" />
+
+            <div style="margin-bottom: 15px; display: flex; align-items: center; gap: 15px;">
+                <span style="font-size: 14px;">Ваша оценка:</span>
+                <div class="star-rating-input" style="display: flex; gap: 5px; cursor: pointer; font-size: 20px;">
+                    <i class="fas fa-star" data-value="1"></i>
+                    <i class="fas fa-star" data-value="2"></i>
+                    <i class="fas fa-star" data-value="3"></i>
+                    <i class="fas fa-star" data-value="4"></i>
+                    <i class="fas fa-star" data-value="5"></i>
+                </div>
+            </div>
+
+            <textarea name="Text" class="det-review-input" rows="3" placeholder="Напишите ваш отзыв..." required></textarea>
+            <button type="submit" class="det-buy-btn" style="width: auto; padding: 12px 30px;">Отправить отзыв</button>
+        </form>
+    </div>
+}
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function updateFinalPrice(price, duration, element) {
+        document.getElementById('finalPriceDisplay').innerText = price.toLocaleString() + " ₽";
+        document.getElementById('selectedDuration').value = duration;
+        document.querySelectorAll('.det-plan-item').forEach(p => p.classList.remove('active'));
+        if (element) element.classList.add('active');
+    }
+
+    function openTab(evt, tabName) {
+        var i, tabcontent, tablinks;
+        tabcontent = document.getElementsByClassName("det-tab-content");
+        for (i = 0; i < tabcontent.length; i++) {
+            tabcontent[i].style.display = "none";
+        }
+        tablinks = document.getElementsByClassName("det-tab-btn");
+        for (i = 0; i < tablinks.length; i++) {
+            tablinks[i].className = tablinks[i].className.replace(" active", "");
+        }
+        document.getElementById(tabName).style.display = "block";
+        evt.currentTarget.className += " active";
+    }
+
+    async function deleteReview(id) {
+        if (!confirm("Вы уверены, что хотите удалить этот отзыв?")) return;
+        const response = await fetch(`/Shop/DeleteReview/${id}`, { method: 'POST' });
+        if (response.ok) { location.reload(); }
+        else { alert("Ошибка при удалении."); }
+    }
+    document.addEventListener('DOMContentLoaded', function() {
+    const stars = document.querySelectorAll('.star-rating-input i');
+    const ratingInput = document.getElementById('selectedRatingValue');
+
+    // Устанавливаем 5 звезд по умолчанию визуально
+    updateStars(5);
+
+    stars.forEach(star => {
+        // Подсветка при наведении
+        star.addEventListener('mouseover', function() {
+            const val = this.getAttribute('data-value');
+            highlightStars(val);
+        });
+
+        // Сброс подсветки при уходе мыши (возврат к выбранному значению)
+        star.addEventListener('mouseout', function() {
+            updateStars(ratingInput.value);
+        });
+
+        // Выбор рейтинга при клике
+        star.addEventListener('click', function() {
+            const val = this.getAttribute('data-value');
+            ratingInput.value = val;
+            updateStars(val);
+        });
+    });
+
+    function highlightStars(val) {
+        stars.forEach(s => {
+            if (s.getAttribute('data-value') <= val) {
+                s.style.color = 'var(--det-star)';
+            } else {
+                s.style.color = 'var(--det-text-muted)';
+            }
+        });
+    }
+
+    function updateStars(val) {
+        stars.forEach(s => {
+            if (s.getAttribute('data-value') <= val) {
+                s.classList.add('active');
+                s.style.color = 'var(--det-star)';
+            } else {
+                s.classList.remove('active');
+                s.style.color = 'var(--det-text-muted)';
+            }
+        });
+    }
+});
+
+</script>

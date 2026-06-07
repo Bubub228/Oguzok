@@ -1,0 +1,153 @@
+﻿@{
+    ViewData["Title"] = "Privacy Policy";
+}
+
+<style>
+    :root {
+        --bg-color: #070c10;
+        --card-bg: #0d141c;
+        --card-border: rgba(139, 92, 246, 0.2);
+        --accent: #8b5cf6;
+        --text-muted: #9ca3af;
+    }
+
+    html, body {
+        height: 100%;
+        margin: 0;
+        color: white;
+        font-family: 'Inter', sans-serif;
+    }
+
+    .wrapper {
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+    }
+
+    .main-content {
+        flex: 1;
+        padding-top: 100px;
+        padding-bottom: 60px;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 800px; 
+        margin: 0 auto;
+    }
+
+    header {
+        position: fixed;
+        top: 0; left: 0; right: 0;
+        height: 70px;
+        background: rgba(7, 12, 16, 0.95);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(255,255,255,0.05);
+        z-index: 1000;
+        display: flex;
+        align-items: center;
+    }
+
+    .header-flex {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+    }
+
+    .btn-action {
+        display: inline-block;
+        padding: 8px 20px;
+        background: var(--accent);
+        color: white;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: 0.2s;
+    }
+
+   
+    .privacy-card {
+        background: var(--card-bg);
+        border: 1px solid var(--card-border);
+        border-radius: 16px;
+        padding: 30px;
+        margin-bottom: 20px;
+        transition: 0.3s;
+    }
+
+    .privacy-card:hover {
+        border-color: var(--accent);
+    }
+
+    .privacy-card h3 {
+        color: var(--accent);
+        margin-top: 0;
+        font-size: 20px;
+    }
+
+    .privacy-card p {
+        color: var(--text-muted);
+        line-height: 1.6;
+        font-size: 15px;
+        margin-bottom: 0;
+    }
+
+    footer {
+        background: #04070a;
+        padding: 30px 0;
+        border-top: 1px solid rgba(255,255,255,0.05);
+        margin-top: auto;
+    }
+
+    .footer-flex {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .footer-column { min-width: 150px; }
+    .footer-column h4 { margin-bottom: 15px; color: #fff; font-size: 16px; }
+    .footer-column a { display: block; color: var(--text-muted); text-decoration: none; margin-bottom: 8px; font-size: 14px; }
+
+    @@media (max-width: 600px) {
+        .nav-links { display: none; }
+        .hero-title { font-size: 32px !important; }
+    }
+</style>
+
+<div class="wrapper">
+    
+
+    <main class="main-content container">
+        <section style="text-align: center; margin-bottom: 50px;">
+            <h1 class="hero-title" style="font-size: 42px; margin-bottom: 20px;">политика конфиденциальности</h1>
+            <p style="color: var(--text-muted);">Мы заботимся о вашей безопасности и анонимности.</p>
+        </section>
+
+        <div class="privacy-card">
+            <h3>01. Сбор информации</h3>
+            <p>Мы собираем только минимальные данные, необходимые для работы сервиса: ваш Email и никнейм. Мы никогда не запрашиваем ваши реальные данные, такие как ФИО или адрес проживания.</p>
+        </div>
+
+        <div class="privacy-card">
+            <h3>02. Использование данных</h3>
+            <p>Ваш Email используется исключительно для авторизации в системе и восстановления доступа к вашим покупкам. Мы не делаем рекламных рассылок без вашего согласия.</p>
+        </div>
+
+        <div class="privacy-card">
+            <h3>03. Защита паролей</h3>
+            <p>Все пароли хранятся в виде криптографических хешей. Это означает, что даже администрация сайта не может увидеть ваш реальный пароль.</p>
+        </div>
+
+        <div class="privacy-card">
+            <h3>04. Файлы Cookie</h3>
+            <p>Мы используем сессионные файлы Cookie, чтобы вы могли оставаться в системе во время просмотра каталога и совершения покупок.</p>
+        </div>
+
+   
+    </main>
+
+   
+</div>

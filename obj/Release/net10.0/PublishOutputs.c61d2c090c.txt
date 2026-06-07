@@ -1,0 +1,15 @@
+E:\ИС\OguzokShop\app\OguzokShop.exe
+E:\ИС\OguzokShop\app\appsettings.Development.json
+E:\ИС\OguzokShop\app\appsettings.json
+E:\ИС\OguzokShop\app\OguzokShop.dll
+E:\ИС\OguzokShop\app\OguzokShop.runtimeconfig.json
+E:\ИС\OguzokShop\app\OguzokShop.pdb
+E:\ИС\OguzokShop\app\BCrypt.Net-Next.dll
+E:\ИС\OguzokShop\app\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+E:\ИС\OguzokShop\app\Microsoft.AspNetCore.Identity.UI.dll
+E:\ИС\OguzokShop\app\Microsoft.EntityFrameworkCore.dll
+E:\ИС\OguzokShop\app\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\ИС\OguzokShop\app\Microsoft.EntityFrameworkCore.Relational.dll
+E:\ИС\OguzokShop\app\Npgsql.dll
+E:\ИС\OguzokShop\app\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+E:\ИС\OguzokShop\app\OguzokShop.deps.json

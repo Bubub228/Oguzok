@@ -1,0 +1,109 @@
+﻿@model OguzokShop.Models.Order
+@{
+    ViewData["Title"] = "Детали заказа";
+}
+
+<div class="order-details-wrapper">
+    <div class="container-narrow">
+        <div class="highlight-block" style="padding: 40px; text-align: center;">
+            <h2 style="color: white; margin-bottom: 10px;">@Model.Product.Name</h2>
+            
+            @if (Model.Product.Type == OguzokShop.Models.ProductType.Cheat)
+            {
+                <p style="color: #94a3b8; font-size: 14px; margin-bottom: 20px;">Ваш уникальный ключ активации:</p>
+                
+                <div class="key-box-container">
+                    <div class="key-box">
+                        <code id="key">@Model.GeneratedKey</code>
+                        <button onclick="copyKey()" class="copy-btn">Копировать</button>
+                    </div>
+                </div>
+            }
+
+            <div class="download-section" style="margin-top: 30px;">
+                <p style="color: #94a3b8; font-size: 14px;">Ссылка на загрузку:</p>
+                <a href="@Model.DownloadUrlAtPurchase" class="download-link" target="_blank">
+                    Скачать файлы
+                </a>
+            </div>
+
+            <div style="margin-top: 40px;">
+                <a asp-action="History" class="btn-back">← Вернуться в историю</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+        .order-details-wrapper { 
+        min-height: 70vh; 
+        display: flex; 
+        align-items: center; 
+        justify-content: center; 
+        padding: 40px 20px;
+    }
+
+    .container-narrow { width: 100%; max-width: 800px; }
+
+
+    .key-box-container {
+        display: flex;
+        justify-content: center;
+        margin: 20px 0;
+    }
+
+    .key-box {
+        background: rgba(139, 92, 246, 0.05);
+        border: 2px dashed rgba(139, 92, 246, 0.4);
+        border-radius: 12px;
+        padding: 15px 25px;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        width: fit-content;
+    }
+
+    /* ИСПРАВЛЕННЫЙ Обычный шрифт для ключа */
+    code { 
+        font-family: inherit; 
+        font-size: 20px; 
+        color: #fff; 
+        letter-spacing: 0; 
+        background: none;
+        padding: 0;
+    }
+
+    .copy-btn {
+        background: #8b5cf6;
+        color: white;
+        border: none;
+        padding: 8px 16px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: 700;
+        font-size: 12px;
+        transition: 0.3s;
+    }
+
+    .copy-btn:hover { background: #7c3aed; }
+
+    .download-link {
+        color: #8b5cf6;
+        text-decoration: underline;
+        font-weight: 600;
+        transition: 0.3s;
+    }
+
+    .download-link:hover { color: #a78bfa; }
+
+    .btn-back { color: #64748b; text-decoration: none; font-size: 14px; transition: 0.3s; }
+    .btn-back:hover { color: #94a3b8; }
+</style>
+
+<script>
+    function copyKey() {
+        const text = document.getElementById('key').innerText;
+        navigator.clipboard.writeText(text);
+        alert('Ключ скопирован!');
+    }
+</script>

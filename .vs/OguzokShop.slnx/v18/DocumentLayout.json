@@ -1,0 +1,965 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u0418\u0421\\OguzokShop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\views\\home\\faq.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:views\\home\\faq.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\views\\admin\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:views\\admin\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\views\\admin\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:views\\admin\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\views\\admin\\createproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:views\\admin\\createproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\viewmodels\\resetpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:viewmodels\\resetpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\viewmodels\\forgotpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:viewmodels\\forgotpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\models\\viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:models\\viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\models\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:models\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\models\\userproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:models\\userproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\models\\purchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:models\\purchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\views\\shop\\catalog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:views\\shop\\catalog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\views\\shop\\productdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:views\\shop\\productdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\views\\account\\profile.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:views\\account\\profile.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\views\\shop\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:views\\shop\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\views\\shop\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:views\\shop\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\controllers\\shopcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:controllers\\shopcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\views\\shop\\history.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:views\\shop\\history.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\migrations\\20260321105940_addcategorytoproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:migrations\\20260321105940_addcategorytoproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260323124018_SyncDatabaseSchema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260323124018_SyncDatabaseSchema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260323123823_FixMissingFields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260323123823_FixMissingFields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\migrations\\20260320135830_finalsync.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:migrations\\20260320135830_finalsync.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\migrations\\20260320135317_fixidentityandcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:migrations\\20260320135317_fixidentityandcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\migrations\\20260320131039_fixapplicationuserinheritance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:migrations\\20260320131039_fixapplicationuserinheritance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\migrations\\20260321111838_addproductfields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:migrations\\20260321111838_addproductfields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\migrations\\20260321111432_updateproductschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:migrations\\20260321111432_updateproductschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\migrations\\20260321125432_addbalancetoapplicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:migrations\\20260321125432_addbalancetoapplicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\migrations\\20260323125317_finalstatesync.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:migrations\\20260323125317_finalstatesync.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\migrations\\20260323101452_adddatetopurchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:migrations\\20260323101452_adddatetopurchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\migrations\\20260323091244_addbalance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:migrations\\20260323091244_addbalance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\migrations\\20260324163540_addorderdetailsfields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:migrations\\20260324163540_addorderdetailsfields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|e:\\\u0438\u0441\\oguzokshop\\migrations\\20260403102032_adduserproductstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FA0AFD9-848B-DEA7-9B85-61DD7FD54BB2}|OguzokShop.csproj|solutionrelative:migrations\\20260403102032_adduserproductstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Views\\Account\\Profile.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Profile.cshtml",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Views\\Account\\Profile.cshtml",
+              "RelativeToolTip": "Views\\Account\\Profile.cshtml",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAAACsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-18T14:06:59.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EditProduct.cshtml",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Views\\Admin\\EditProduct.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\EditProduct.cshtml",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Views\\Admin\\EditProduct.cshtml",
+              "RelativeToolTip": "Views\\Admin\\EditProduct.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcBAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-21T11:40:56.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Products.cshtml",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Views\\Admin\\Products.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Products.cshtml",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Views\\Admin\\Products.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Products.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-21T11:21:58.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FAQ.cshtml",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Views\\Home\\FAQ.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\FAQ.cshtml",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Views\\Home\\FAQ.cshtml",
+              "RelativeToolTip": "Views\\Home\\FAQ.cshtml",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAAAJMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-18T15:26:22.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ResetPassword.cshtml",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Views\\Account\\ResetPassword.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\ResetPassword.cshtml",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Views\\Account\\ResetPassword.cshtml",
+              "RelativeToolTip": "Views\\Account\\ResetPassword.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-03T16:26:24.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAowBQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T12:14:43.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreateProduct.cshtml",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Views\\Admin\\CreateProduct.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\CreateProduct.cshtml",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Views\\Admin\\CreateProduct.cshtml",
+              "RelativeToolTip": "Views\\Admin\\CreateProduct.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACABAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-21T11:18:14.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-18T14:53:13.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAMIAAAAAAAAAAAAAAE8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T12:14:46.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T11:51:41.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T11:51:43.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T12:22:33.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T07:33:42.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAAABkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T13:16:56.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ForgotPassword.cshtml",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\ForgotPassword.cshtml",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeToolTip": "Views\\Account\\ForgotPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-29T13:02:36.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ResetPasswordViewModel.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\ViewModels\\ResetPasswordViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ResetPasswordViewModel.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\ViewModels\\ResetPasswordViewModel.cs",
+              "RelativeToolTip": "ViewModels\\ResetPasswordViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T06:52:52.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ForgotPasswordViewModel.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\ViewModels\\ForgotPasswordViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ForgotPasswordViewModel.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\ViewModels\\ForgotPasswordViewModel.cs",
+              "RelativeToolTip": "ViewModels\\ForgotPasswordViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T12:43:38.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ViewModel.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Models\\ViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModel.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Models\\ViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T14:29:13.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserProfile.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Models\\UserProfile.cs",
+              "RelativeDocumentMoniker": "Models\\UserProfile.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Models\\UserProfile.cs",
+              "RelativeToolTip": "Models\\UserProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T09:25:24.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UserProduct.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Models\\UserProduct.cs",
+              "RelativeDocumentMoniker": "Models\\UserProduct.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Models\\UserProduct.cs",
+              "RelativeToolTip": "Models\\UserProduct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T10:13:11.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T14:00:01.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Review.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Models\\Review.cs",
+              "RelativeDocumentMoniker": "Models\\Review.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Models\\Review.cs",
+              "RelativeToolTip": "Models\\Review.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwBYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T12:37:38.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Models\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\RegisterViewModel.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Models\\RegisterViewModel.cs",
+              "RelativeToolTip": "Models\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T15:30:08.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Purchase.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Models\\Purchase.cs",
+              "RelativeDocumentMoniker": "Models\\Purchase.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Models\\Purchase.cs",
+              "RelativeToolTip": "Models\\Purchase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T14:01:03.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Product.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAADwvxsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T14:00:48.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Order.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Models\\Order.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Models\\Order.cs",
+              "RelativeToolTip": "Models\\Order.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAIwAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T15:06:29.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T13:20:23.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Models\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\LoginViewModel.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Models\\LoginViewModel.cs",
+              "RelativeToolTip": "Models\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T16:24:48.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T11:51:57.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Models\\ApplicationUser.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T11:28:37.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "Data\\DbInitializer.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "Data\\DbInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T10:44:38.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T14:05:01.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAswL0AAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T14:06:08.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Catalog.cshtml",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Views\\Shop\\Catalog.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shop\\Catalog.cshtml",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Views\\Shop\\Catalog.cshtml",
+              "RelativeToolTip": "Views\\Shop\\Catalog.cshtml",
+              "ViewState": "AgIAABkBAAAAAAAAAAAAALIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T11:54:53.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ProductDetails.cshtml",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Views\\Shop\\ProductDetails.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shop\\ProductDetails.cshtml",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Views\\Shop\\ProductDetails.cshtml",
+              "RelativeToolTip": "Views\\Shop\\ProductDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkBAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T08:53:49.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "20260403102032_AddUserProductsTable.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260403102032_AddUserProductsTable.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260403102032_AddUserProductsTable.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260403102032_AddUserProductsTable.cs",
+              "RelativeToolTip": "Migrations\\20260403102032_AddUserProductsTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T10:20:32.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Profile.cshtml.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Views\\Account\\Profile.cshtml.cs",
+              "RelativeDocumentMoniker": "Views\\Account\\Profile.cshtml.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Views\\Account\\Profile.cshtml.cs",
+              "RelativeToolTip": "Views\\Account\\Profile.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T10:58:02.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAAwC8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T10:31:34.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAADwvxUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T14:23:05.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "History.cshtml",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Views\\Shop\\History.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shop\\History.cshtml",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Views\\Shop\\History.cshtml",
+              "RelativeToolTip": "Views\\Shop\\History.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T10:36:56.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "OrderDetails.cshtml",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Views\\Shop\\OrderDetails.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shop\\OrderDetails.cshtml",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Views\\Shop\\OrderDetails.cshtml",
+              "RelativeToolTip": "Views\\Shop\\OrderDetails.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAEgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-24T15:24:40.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAkwAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T14:07:21.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ShopController.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Controllers\\ShopController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ShopController.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Controllers\\ShopController.cs",
+              "RelativeToolTip": "Controllers\\ShopController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAqwE0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T14:06:32.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "20260324163540_AddOrderDetailsFields.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260324163540_AddOrderDetailsFields.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260324163540_AddOrderDetailsFields.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260324163540_AddOrderDetailsFields.cs",
+              "RelativeToolTip": "Migrations\\20260324163540_AddOrderDetailsFields.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T16:35:40.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "History.cshtml.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Views\\Shop\\History.cshtml.cs",
+              "RelativeDocumentMoniker": "Views\\Shop\\History.cshtml.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Views\\Shop\\History.cshtml.cs",
+              "RelativeToolTip": "Views\\Shop\\History.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T15:15:36.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "20260321105940_AddCategoryToProducts.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260321105940_AddCategoryToProducts.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260321105940_AddCategoryToProducts.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260321105940_AddCategoryToProducts.cs",
+              "RelativeToolTip": "Migrations\\20260321105940_AddCategoryToProducts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T10:59:40.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "20260323125317_FinalStateSync.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260323125317_FinalStateSync.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260323125317_FinalStateSync.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260323125317_FinalStateSync.cs",
+              "RelativeToolTip": "Migrations\\20260323125317_FinalStateSync.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T12:53:17.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "20260323124018_SyncDatabaseSchema.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260323124018_SyncDatabaseSchema.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260323124018_SyncDatabaseSchema.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260323124018_SyncDatabaseSchema.cs",
+              "RelativeToolTip": "Migrations\\20260323124018_SyncDatabaseSchema.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T12:40:18.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "20260323123823_FixMissingFields.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260323123823_FixMissingFields.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260323123823_FixMissingFields.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260323123823_FixMissingFields.cs",
+              "RelativeToolTip": "Migrations\\20260323123823_FixMissingFields.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T12:38:23.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "20260323101452_AddDateToPurchase.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260323101452_AddDateToPurchase.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260323101452_AddDateToPurchase.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260323101452_AddDateToPurchase.cs",
+              "RelativeToolTip": "Migrations\\20260323101452_AddDateToPurchase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T10:14:52.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "20260323091244_AddBalance.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260323091244_AddBalance.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260323091244_AddBalance.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260323091244_AddBalance.cs",
+              "RelativeToolTip": "Migrations\\20260323091244_AddBalance.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowDMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T09:12:44.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "20260321125432_AddBalanceToApplicationUser.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260321125432_AddBalanceToApplicationUser.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260321125432_AddBalanceToApplicationUser.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260321125432_AddBalanceToApplicationUser.cs",
+              "RelativeToolTip": "Migrations\\20260321125432_AddBalanceToApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T12:54:32.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "20260321111838_AddProductFields.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260321111838_AddProductFields.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260321111838_AddProductFields.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260321111838_AddProductFields.cs",
+              "RelativeToolTip": "Migrations\\20260321111838_AddProductFields.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T11:18:38.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "20260321111432_UpdateProductSchema.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260321111432_UpdateProductSchema.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260321111432_UpdateProductSchema.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260321111432_UpdateProductSchema.cs",
+              "RelativeToolTip": "Migrations\\20260321111432_UpdateProductSchema.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T11:14:32.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "20260320135830_FinalSync.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260320135830_FinalSync.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260320135830_FinalSync.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260320135830_FinalSync.cs",
+              "RelativeToolTip": "Migrations\\20260320135830_FinalSync.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T13:58:30.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "20260320135317_FixIdentityAndContext.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260320135317_FixIdentityAndContext.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260320135317_FixIdentityAndContext.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260320135317_FixIdentityAndContext.cs",
+              "RelativeToolTip": "Migrations\\20260320135317_FixIdentityAndContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T13:53:17.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "20260320131039_FixApplicationUserInheritance.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260320131039_FixApplicationUserInheritance.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260320131039_FixApplicationUserInheritance.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\20260320131039_FixApplicationUserInheritance.cs",
+              "RelativeToolTip": "Migrations\\20260320131039_FixApplicationUserInheritance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T13:10:39.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "E:\\\u0418\u0421\\OguzokShop\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T11:31:12.933Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+﻿@{
+    ViewData["Title"] = "FAQ - Ответы на вопросы";
+}
+
+<style>
+    :root {
+        --bg-color: #070c10;
+        --card-bg: #0d141c;
+        --card-border: rgba(139, 92, 246, 0.2);
+        --accent: #8b5cf6;
+        --text-muted: #9ca3af;
+    }
+
+    html, body { height: 100%; margin: 0; color: white; font-family: 'Inter', sans-serif; }
+    .wrapper { display: flex; flex-direction: column; min-height: 100vh; }
+    .main-content { flex: 1; padding-top: 120px; padding-bottom: 60px; }
+    .container { width: 90%; max-width: 800px; margin: 0 auto; }
+
+    header {
+        position: fixed; top: 0; left: 0; right: 0; height: 70px;
+        background: rgba(7, 12, 16, 0.95); backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(255,255,255,0.05); z-index: 1000;
+        display: flex; align-items: center;
+    }
+
+    
+    .faq-item {
+        background: var(--card-bg);
+        border: 1px solid var(--card-border);
+        border-radius: 12px;
+        margin-bottom: 15px;
+        overflow: hidden;
+        transition: 0.3s;
+    }
+
+    .faq-question {
+        padding: 20px;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-weight: 600;
+        user-select: none;
+    }
+
+    .faq-question:hover { background: rgba(139, 92, 246, 0.05); }
+
+    .faq-answer {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease-out;
+        background: rgba(0,0,0,0.2);
+    }
+
+    .faq-answer-content {
+        padding: 20px;
+        color: var(--text-muted);
+        line-height: 1.6;
+        border-top: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .faq-item.active { border-color: var(--accent); }
+    .faq-item.active .faq-answer { max-height: 500px; } 
+    
+    .arrow {
+        transition: transform 0.3s;
+        border: solid var(--accent);
+        border-width: 0 2px 2px 0;
+        display: inline-block;
+        padding: 3px;
+        transform: rotate(45deg);
+    }
+    .faq-item.active .arrow { transform: rotate(-135deg); }
+
+  
+</style>
+
+<div class="wrapper">
+    
+
+    <main class="main-content container">
+    <h1 style="text-align: center; margin-bottom: 40px; font-size: 42px; font-weight: 900; letter-spacing: -1px;">
+        Частые вопросы <span style="color: var(--accent);">FAQ</span>
+    </h1>
+
+    <div class="faq-list">
+        <div class="faq-item">
+            <div class="faq-question">Как я получу свой товар? <span class="arrow"></span></div>
+            <div class="faq-answer"><div class="faq-answer-content">После успешной оплаты ссылка на скачивание и лицензионный ключ мгновенно появятся в вашем личном кабинете и придут на почту.</div></div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Безопасно ли это для моего аккаунта? <span class="arrow"></span></div>
+            <div class="faq-answer"><div class="faq-answer-content">Мы используем уникальные алгоритмы обхода анти-читов. Однако любой сторонний софт несет минимальные риски — рекомендуем использовать проверенные функции.</div></div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Какие системные требования у софта? <span class="arrow"></span></div>
+            <div class="faq-answer">
+                <div class="faq-answer-content">
+                    Наш софт оптимизирован и практически не влияет на FPS. 
+                    Требуется Windows 10/11 (x64), установленный .NET Framework 4.8+ и Visual C++ Redistributable. 
+                </div>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Можно ли вернуть деньги, если мне не понравилось? <span class="arrow"></span></div>
+            <div class="faq-answer">
+                <div class="faq-answer-content">
+                    Возврат средств возможен только в случае полной неработоспособности софта на вашем ПК, которую не смогла устранить поддержка. 
+                    По личным причинам («передумал», «не понравилось») возвраты не производятся.
+                </div>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Нужно ли отключать антивирус? <span class="arrow"></span></div>
+            <div class="faq-answer">
+                <div class="faq-answer-content">
+                    Да, большинство антивирусов и Защитник Windows блокируют инжекторы софта.
+                    Это происходит из-за специфики работы ПО (взаимодействие с процессами игры). Добавьте папку с софтом в исключения.
+                </div>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Как работают подписки (1 день / 30 дней)? <span class="arrow"></span></div>
+            <div class="faq-answer">
+                <div class="faq-answer-content">
+                    Время подписки начинает отсчитываться с момента первого запуска софта (активации ключа), а не с момента покупки. 
+                    Вы можете купить ключ сейчас, а активировать его через неделю.
+                </div>
+            </div>
+        </div>
+
+     
+
+        <div class="faq-item">
+            <div class="faq-question">Как связаться с поддержкой? <span class="arrow"></span></div>
+            <div class="faq-answer">
+                <div class="faq-answer-content">
+                    Вы можете написать нам в Telegram или на почту 
+                    Время ответа технического специалиста обычно не превышает 30 минут в рабочее время.
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+    
+</div>
+
+<script>
+    document.querySelectorAll('.faq-question').forEach(question => {
+        question.addEventListener('click', () => {
+            const currentItem = question.parentElement;
+            
+            // Закрываем все остальные открытые вопросы
+            document.querySelectorAll('.faq-item').forEach(item => {
+                if (item !== currentItem) {
+                    item.classList.remove('active');
+                }
+            });
+
+            // Переключаем текущий
+            currentItem.classList.toggle('active');
+        });
+    });
+</script>

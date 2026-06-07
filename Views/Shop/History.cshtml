@@ -1,0 +1,93 @@
+﻿@model IEnumerable<OguzokShop.Models.Order>
+@{
+    ViewData["Title"] = "История покупок";
+}
+
+<div class="history-page-wrapper">
+    <div class="container-narrow">
+        <div class="highlight-block" style="padding: 30px;">
+            <div class="header-flex">
+                <a asp-controller="Home" asp-action="Index" class="btn-back">
+                    <i class="bi bi-arrow-left"></i> На главную
+                </a>
+                <h2 style="margin: 0; color: white; font-weight: 800;">История покупок</h2>
+            </div>
+
+            <div class="history-content">
+                @if (Model != null && Model.Any())
+                {
+                    <table class="history-table">
+                        <thead>
+                            <tr>
+                                <th>Наименование</th>
+                                <th>Дата</th>
+                                <th>Сумма</th>
+                                <th class="text-right">Действие</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var p in Model)
+                            {
+                                <tr>
+                                    <td class="product-name">@(p.Product?.Name ?? "Товар удален")</td>
+                                    <td class="date">@p.PurchaseDate.ToString("g")</td>
+                                    <td class="amount">@p.PricePaid.ToString("N0") ₽</td>
+                                    <td class="text-right">
+                                        <a asp-action="OrderDetails" asp-route-id="@p.Id" class="btn-get-key">
+                                            Получить ключ
+                                        </a>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                }
+                else
+                {
+                    <div class="empty-msg">
+                        <p style="font-size: 40px;">😶</p>
+                        <p>Вы еще ничего не приобрели</p>
+                        <a asp-action="Catalog" class="btn" style="margin-top: 20px; display: inline-block;">В каталог</a>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .history-page-wrapper { min-height: 80vh; padding: 40px 20px; display: flex; justify-content: center; }
+    .container-narrow { width: 100%; max-width: 1000px; }
+    .header-flex { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
+    .btn-back { color: #8b5cf6; text-decoration: none; font-weight: 600; font-size: 14px; }
+    
+    .history-table { width: 100%; border-collapse: collapse; }
+    .history-table th { text-align: left; color: #94a3b8; font-size: 11px; text-transform: uppercase; padding: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+    .history-table td { padding: 15px; color: #d1d5db; border-bottom: 1px solid rgba(255,255,255,0.05); }
+    
+    .product-name { color: white; font-weight: 700; }
+    .amount { color: #fff; font-weight: 600; font-size: 16px; }
+    .date { color: #64748b; font-size: 13px; }
+    
+    .text-right { text-align: right; }
+    
+    .btn-get-key {
+        background: rgba(139, 92, 246, 0.1);
+        color: #a78bfa;
+        padding: 8px 16px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-size: 12px;
+        font-weight: 700;
+        border: 1px solid rgba(139, 92, 246, 0.3);
+        transition: all 0.3s ease;
+    }
+
+    .btn-get-key:hover {
+        background: #8b5cf6;
+        color: white;
+        box-shadow: 0 0 15px rgba(139, 92, 246, 0.4);
+    }
+
+    .empty-msg { text-align: center; padding: 60px; color: #94a3b8; }
+</style>

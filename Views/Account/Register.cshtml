@@ -1,0 +1,149 @@
+﻿@model OguzokShop.Models.RegisterViewModel
+@{
+    ViewData["Title"] = "Регистрация";
+}
+
+<div class="auth-container">
+    <div class="glass-card auth-card-adaptive">
+        <h2 class="auth-header">Создать аккаунт</h2>
+
+        <form asp-action="Register" method="post" id="registerForm">
+            <div asp-validation-summary="ModelOnly" class="d-none" id="validationSource"></div>
+
+            <div class="form-group-custom">
+                <label class="label-left">Имя пользователя (Никнейм)</label>
+                <input asp-for="UserName" class="glass-input" placeholder="Например, Oguzok_1337" required />
+            </div>
+
+            <div class="form-group-custom">
+                <label class="label-left">Электронная почта</label>
+                <input asp-for="Email" type="email" class="glass-input" placeholder="example@mail.com" required />
+            </div>
+
+            <div class="form-group-custom">
+                <label class="label-left">Пароль</label>
+                <input asp-for="Password" type="password" class="glass-input" placeholder="••••••••" required />
+            </div>
+
+            <div class="form-group-custom">
+                <label class="label-left">Подтвердите пароль</label>
+                <input asp-for="ConfirmPassword" type="password" class="glass-input" placeholder="••••••••" required />
+            </div>
+
+            <button type="submit" class="btn-glow-main">Зарегистрироваться</button>
+        </form>
+
+        <div class="auth-footer-links mt-4">
+            <span class="text-white-50">Уже есть профиль?</span>
+            <a href="/Account/Login" class="ms-1">Войти в аккаунт</a>
+        </div>
+    </div>
+</div>
+
+<div id="errorToast" class="toast-error">
+    <i class="bi bi-shield-exclamation me-2"></i>
+    <span id="errorText"></span>
+</div>
+
+<style>
+    .auth-container {
+        display: flex; justify-content: center; align-items: center;
+        min-height: 85vh; padding: 20px;
+    }
+
+    .auth-card-adaptive {
+        background: rgba(255, 255, 255, 0.03);
+        backdrop-filter: blur(25px);
+        -webkit-backdrop-filter: blur(25px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 24px;
+        padding: 40px;
+        width: 100%;
+        max-width: 480px;
+        transition: transform 0.3s ease;
+    }
+
+    /* Адаптивность под разрешения мониторов */
+    @@media (max-width: 576px) {
+        .auth-card-adaptive {
+            padding: 25px;
+            max-width: 100%;
+        }
+    }
+
+    .auth-header { text-align: center; margin-bottom: 30px; font-weight: 800; color: white; }
+
+    .form-group-custom {
+        display: flex; flex-direction: column;
+        align-items: flex-start;
+        width: 100%; margin-bottom: 20px;
+    }
+
+    .label-left {
+        color: rgba(255, 255, 255, 0.5);
+        font-size: 13px; margin-bottom: 8px; margin-left: 5px;
+    }
+
+    .glass-input {
+        width: 100%;
+        background: rgba(0, 0, 0, 0.3) !important;
+        border: 1px solid rgba(255, 255, 255, 0.1) !important;
+        border-radius: 12px; padding: 14px;
+        color: white; outline: none;
+        box-sizing: border-box;
+    }
+
+    .glass-input:focus {
+        border-color: #8b5cf6 !important;
+        background: rgba(139, 92, 246, 0.05) !important;
+    }
+
+    .btn-glow-main {
+        width: 100%; background: #8b5cf6; border: none;
+        color: white; padding: 16px; border-radius: 14px;
+        font-weight: 700; cursor: pointer;
+        transition: 0.3s; margin-top: 10px;
+    }
+
+    .btn-glow-main:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 0 25px rgba(139, 92, 246, 0.5);
+    }
+
+    /* Всплывающее уведомление */
+    .toast-error {
+        position: fixed; top: 30px; right: -450px;
+        background: #ef4444; color: white;
+        padding: 16px 25px; border-radius: 12px;
+        box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+        transition: right 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        z-index: 10000; display: flex; align-items: center;
+        font-weight: 500;
+    }
+
+    .toast-error.show { right: 30px; }
+
+    .auth-footer-links { text-align: center; font-size: 14px; }
+    .auth-footer-links a { color: #a78bfa; text-decoration: none; font-weight: 600; }
+    .auth-footer-links a:hover { text-decoration: underline; }
+</style>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const errorSource = document.getElementById("validationSource");
+        // Проверяем наличие текста ошибки от ASP.NET Core
+        if (errorSource && errorSource.innerText.trim() !== "") {
+            const toast = document.getElementById("errorToast");
+            const text = document.getElementById("errorText");
+            
+            // Берем первую ошибку из списка
+            text.innerText = errorSource.innerText.split('\n')[0] || "Ошибка при регистрации";
+            toast.classList.add("show");
+
+            // Скрываем через 5 секунд
+            setTimeout(() => {
+                toast.classList.remove("show");
+            }, 5000);
+        }
+    });
+</script>

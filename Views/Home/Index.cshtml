@@ -1,0 +1,220 @@
+﻿@model IEnumerable<OguzokShop.Models.Product>
+
+@{
+    ViewData["Title"] = "Главная";
+}
+<style>
+    :root {
+        --accent: #8b5cf6;
+        --accent-bright: #a78bfa;
+        --bg: #030508;
+        --card: #0e161e;
+        --card-dark: #05080a;
+        --border: rgba(255, 255, 255, 0.05);
+        --text: #ffffff;
+        --text-dim: #abb2bf;
+    }
+
+    /* Стили секций-подложек */
+    .features-highlight-box, .popular-highlight-box {
+        background: rgba(14, 22, 30, 0.4);
+        border: 1px solid rgba(139, 92, 246, 0.15);
+        border-radius: 32px;
+        backdrop-filter: blur(8px);
+        box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+    }
+
+    /* КАРТОЧКА ТОВАРА */
+    .oguzok-product-card {
+        background: var(--card);
+        border-radius: 24px;
+        padding: 20px;
+        border: 1px solid var(--border);
+        transition: all 0.4s ease;
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        height: 100%; 
+    }
+
+        .oguzok-product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+            border-color: rgba(139, 92, 246, 0.3);
+        }
+
+    .oguzok-card-image-wrapper {
+        position: relative;
+        width: 100%;
+        height: 200px;
+        background: var(--card-dark);
+        border-radius: 18px;
+        margin-bottom: 20px;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .oguzok-card-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: 0.5s transform;
+    }
+
+    .oguzok-product-card:hover .oguzok-card-image {
+        transform: scale(1.08);
+    }
+
+  
+    .oguzok-tag-badge {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        background: #0e161e; 
+        color: #ffffff;
+        padding: 6px 14px;
+        border-radius: 10px;
+        font-size: 10px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        z-index: 5;
+    }
+
+    /* РЕЙТИНГ И ТЕКСТ */
+    .rating-box {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        margin-bottom: 12px;
+    }
+
+    .star-icon {
+        color: #f59e0b;
+        font-size: 14px;
+    }
+
+    .oguzok-card-title {
+        font-size: 20px;
+        font-weight: 800;
+        margin-bottom: 10px;
+        color: white;
+    }
+
+    .oguzok-card-description {
+        font-size: 14px;
+        color: var(--text-dim);
+        margin-bottom: 20px;
+        line-height: 1.5;
+        height: 42px;
+        overflow: hidden;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+    }
+
+    .btn-buy {
+        background: var(--accent);
+        color: white !important;
+        text-decoration: none;
+        padding: 12px;
+        border-radius: 14px;
+        text-align: center;
+        font-weight: 800;
+        transition: 0.3s;
+        border: none;
+    }
+
+        .btn-buy:hover {
+            box-shadow: 0 0 20px rgba(139, 92, 246, 0.4);
+            filter: brightness(1.1);
+        }
+
+    .feature-card {
+        background: rgba(255,255,255,0.02);
+        border: 1px solid var(--border);
+        padding: 30px;
+        border-radius: 20px;
+        text-align: center;
+    }
+
+   
+    .popular-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 45px 30px; 
+    }
+</style>
+
+<section style="padding: 120px 20px; text-align: center;">
+    <h1 style="font-size: 72px; font-weight: 900; letter-spacing: -3px; margin-bottom: 20px;">
+        OGUZOK<span style="color: var(--accent);">SHOP</span>
+    </h1>
+    <p style="color: var(--text-dim); font-size: 20px; max-width: 600px; margin: 0 auto 40px auto;">
+        Лучшее программное обеспечение для ваших любимых игр с автоматической выдачей товара.
+    </p>
+    <a asp-controller="Shop" asp-action="Catalog" class="btn-buy" style="padding: 15px 40px; font-size: 18px; display: inline-block;">Перейти в каталог</a>
+</section>
+
+<section class="features-highlight-box" style="max-width: 1200px; margin: 0 auto 100px auto; padding: 40px 20px;">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px;">
+        <div class="feature-card">
+            <h3 style="color: var(--accent); margin-bottom: 10px;">Безопасность</h3>
+            <p style="color: var(--text-dim); font-size: 14px;">Уникальные алгоритмы обхода античитов.</p>
+        </div>
+        <div class="feature-card">
+            <h3 style="color: var(--accent); margin-bottom: 10px;">Мгновенно</h3>
+            <p style="color: var(--text-dim); font-size: 14px;">Доступ к софту сразу после транзакции.</p>
+        </div>
+        <div class="feature-card">
+            <h3 style="color: var(--accent); margin-bottom: 10px;">Поддержка</h3>
+            <p style="color: var(--text-dim); font-size: 14px;">Мы на связи 24/7, чтобы помочь вам.</p>
+        </div>
+    </div>
+</section>
+
+<section class="popular-highlight-box" style="max-width: 1200px; margin: 0 auto 100px auto; padding: 50px 30px;">
+    <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 35px;">
+        <div style="width: 12px; height: 12px; background: var(--accent); border-radius: 3px; box-shadow: 0 0 10px var(--accent);"></div>
+        <h2 style="font-size: 32px; font-weight: 800; margin: 0; color: white;">Популярно сейчас</h2>
+    </div>
+
+    <div class="popular-grid">
+        @if (Model != null)
+        {
+            @foreach (var item in Model)
+            {
+                <div class="oguzok-product-card">
+                    <div class="oguzok-card-image-wrapper">
+                        @if (!string.IsNullOrEmpty(item.Tag))
+                        {
+                            <div class="oguzok-tag-badge">@item.Tag</div>
+                        }
+                        <img src="@item.ImagePath" class="oguzok-card-image" onerror="this.src='/img/no-image.png'">
+                    </div>
+
+                    <div class="rating-box">
+                        <span class="star-icon">★</span>
+                        <span style="font-weight: 700; font-size: 14px; color: white;">
+                            @(item.Reviews?.Any() == true ? item.Reviews.Average(r => r.Rating).ToString("0.0") : "0.0")
+                        </span>
+                    </div>
+
+                    <h3 class="oguzok-card-title">@item.Name</h3>
+                    <p class="oguzok-card-description">@item.Description</p>
+
+                    <div style="display:flex; justify-content:space-between; align-items:center; border-top: 1px solid var(--border); padding-top:20px; margin-top:auto;">
+                        <div>
+                            <span style="display:block; font-size: 11px; color: var(--text-dim); text-transform: uppercase; font-weight: 700;">Цена</span>
+                            <span style="font-weight:900; font-size:24px; color: white;">@item.Price1Day.ToString("N0") ₽</span>
+                        </div>
+                        <a asp-controller="Shop" asp-action="ProductDetails" asp-route-id="@item.Id" class="btn-buy" style="padding: 10px 25px;">Купить</a>
+                    </div>
+                </div>
+            }
+        }
+    </div>
+</section>

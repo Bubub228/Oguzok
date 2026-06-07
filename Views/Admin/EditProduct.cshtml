@@ -1,0 +1,287 @@
+﻿@model OguzokShop.Models.Product
+
+@{
+    ViewData["Title"] = "Редактирование товара: " + Model.Name;
+}
+
+<style>
+    :root {
+        --edit-bg: #070c10;
+        --edit-card: #0e161e;
+        --edit-card-dark: #05080a;
+        --edit-accent: #8b5cf6;
+        --edit-border: rgba(255, 255, 255, 0.05);
+        --edit-text: #ffffff;
+        --edit-text-muted: #abb2bf;
+    }
+
+    .edit-wrapper {
+        padding: 100px 40px;
+        background-color: var(--edit-bg);
+        min-height: 100vh;
+        color: white;
+        font-family: 'Inter', sans-serif;
+    }
+
+    .edit-hero-section {
+        text-align: center;
+        margin-bottom: 60px;
+    }
+
+        .edit-hero-section h1 {
+            font-size: 64px;
+            font-weight: 900;
+            margin-bottom: 15px;
+            letter-spacing: -2px;
+        }
+
+    .edit-section {
+        max-width: 850px;
+        margin: 0 auto;
+        background: var(--edit-card);
+        padding: 50px;
+        border-radius: 24px;
+        border: 1px solid var(--edit-border);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .form-label-small {
+        color: var(--edit-text-muted);
+        font-size: 11px;
+        text-transform: uppercase;
+        font-weight: 700;
+        margin-bottom: 8px;
+        display: block;
+        letter-spacing: 0.5px;
+    }
+
+    .form-control-custom {
+        background: var(--edit-card-dark) !important;
+        border: 1px solid var(--edit-border);
+        border-radius: 12px;
+        color: white !important;
+        padding: 15px;
+        width: 100%;
+        margin-bottom: 25px;
+        box-sizing: border-box;
+        transition: 0.3s;
+        outline: none;
+        color-scheme: dark;
+    }
+
+  
+    select.form-control-custom {
+        appearance: none;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='white' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: calc(100% - 15px) center;
+    }
+
+    .form-control-custom option {
+        background-color: #0e161e !important;
+        color: white !important;
+    }
+
+    .form-control-custom[type="file"]::file-selector-button {
+        background: var(--edit-accent) !important;
+        color: white !important;
+        border: none;
+        border-radius: 8px;
+        padding: 8px 16px;
+        margin-right: 15px;
+        font-weight: 700;
+        font-size: 12px;
+        text-transform: uppercase;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+        .form-control-custom[type="file"]::file-selector-button:hover {
+            filter: brightness(1.2);
+        }
+
+    .price-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        margin-bottom: 25px;
+    }
+
+    .price-item span {
+        font-size: 11px;
+        color: #666;
+        margin-bottom: 8px;
+        text-transform: uppercase;
+        font-weight: 700;
+    }
+
+    .btn-save {
+        background: var(--edit-accent);
+        color: white;
+        border: none;
+        padding: 18px;
+        border-radius: 12px;
+        width: 100%;
+        font-weight: 800;
+        font-size: 16px;
+        text-transform: uppercase;
+        cursor: pointer;
+        transition: 0.3s;
+        box-shadow: 0 4px 15px rgba(139, 92, 246, 0.3);
+    }
+
+    .btn-delete {
+        background: rgba(239, 68, 68, 0.1);
+        color: #ef4444;
+        border: 1px solid #ef4444;
+        padding: 12px;
+        border-radius: 10px;
+        width: 100%;
+        font-weight: 700;
+        margin-top: 15px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .image-upload-divider {
+        display: flex;
+        align-items: center;
+        text-align: center;
+        margin: -10px 0 15px 0;
+        color: #444;
+        font-size: 10px;
+        font-weight: 800;
+        text-transform: uppercase;
+    }
+
+        .image-upload-divider::before, .image-upload-divider::after {
+            content: '';
+            flex: 1;
+            border-bottom: 1px solid var(--edit-border);
+        }
+
+    .field-hint {
+        font-size: 11px;
+        color: #555;
+        margin-top: -20px;
+        margin-bottom: 20px;
+        display: block;
+    }
+</style>
+
+<div class="edit-wrapper">
+    <div class="edit-hero-section">
+        <h1>Панель управления</h1>
+        <p>Редактирование: @Model.Name</p>
+    </div>
+
+    <div class="edit-section">
+        <div asp-validation-summary="All" class="text-danger validation-summary-errors" style="@(ViewData.ModelState.IsValid ? "display:none;" : "")"></div>
+
+        <form asp-action="EditProduct" method="post" enctype="multipart/form-data">
+            @Html.AntiForgeryToken()
+            <input type="hidden" asp-for="Id" />
+
+            <div class="row">
+                <div class="col-md-7">
+                    <label class="form-label-small">Название товара</label>
+                    <input asp-for="Name" class="form-control-custom" required />
+
+                    <label class="form-label-small">Текущая категория: <span style="color: var(--edit-accent)">@Model.Tag</span></label>
+                    <input type="hidden" asp-for="Tag" />
+
+                    <label class="form-label-small">Сменить категорию (Выбрать из списка)</label>
+                    <select name="SelectedTag" class="form-control-custom">
+                        <option value="" style="background-color: #0e161e;">-- Оставить текущую --</option>
+                        @if (ViewBag.ExistingCategories != null)
+                        {
+                            foreach (var cat in ViewBag.ExistingCategories)
+                            {
+                                <option value="@cat" style="background-color: #0e161e;">@cat</option>
+                            }
+                        }
+                    </select>
+
+                    <label class="form-label-small">Или создать новую</label>
+                    <input type="text" name="NewCategory" class="form-control-custom" placeholder="Введите название новой категории..." />
+
+                    <label class="form-label-small">Описание</label>
+                    <textarea asp-for="Description" class="form-control-custom" rows="12"></textarea>
+                </div>
+
+                <div class="col-md-5">
+                    <label class="form-label-small">Загрузить новое фото (Локально)</label>
+                    <input type="file" name="ImageFile" class="form-control-custom" accept="image/*" />
+                    
+                    <div class="image-upload-divider">ИЛИ</div>
+
+                    <label class="form-label-small">Прямой URL Изображения</label>
+                    <input asp-for="ImagePath" class="form-control-custom" placeholder="https://..." />
+                    <span class="field-hint" style="margin-top: -15px;">Оставьте старую ссылку или загрузите файл выше.</span>
+
+                    <label class="form-label-small">URL для скачивания (после покупки)</label>
+                    <input asp-for="DownloadUrl" class="form-control-custom" required />
+
+                    <label class="form-label-small">Цены тарифов (₽)</label>
+                    <div class="price-grid">
+                        <div class="price-item">
+                            <span>1 день</span>
+                            <input asp-for="Price1Day" class="form-control-custom" style="margin-bottom:0;" />
+                        </div>
+                        <div class="price-item">
+                            <span>7 дней</span>
+                            <input asp-for="Price7Days" class="form-control-custom" style="margin-bottom:0;" />
+                        </div>
+                        <div class="price-item">
+                            <span>30 дней</span>
+                            <input asp-for="Price30Days" class="form-control-custom" style="margin-bottom:0;" />
+                        </div>
+                        <div class="price-item">
+                            <span>365 дней</span>
+                            <input asp-for="Price365Days" class="form-control-custom" style="margin-bottom:0;" />
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-save">Сохранить изменения</button>
+                </div>
+            </div>
+        </form>
+
+        <form asp-action="DeleteProduct" asp-route-id="@Model.Id" method="post" onsubmit="return confirm('Вы уверены, что хотите удалить этот товар?');">
+            <button type="submit" class="btn-delete">Удалить товар</button>
+        </form>
+        
+        <a asp-action="Products" class="btn btn-link w-100 mt-3 text-muted" style="text-decoration:none;">Назад к списку</a>
+    </div>
+</div>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+    $(document).ready(function () {
+    // Функция расчета цен при вводе в поле "1 день"
+    $('#Price1Day').on('input', function () {
+    let basePrice = parseFloat($(this).val());
+
+    if (!isNaN(basePrice) && basePrice > 0) {
+    // Коэффициенты скидок
+    const discount7 = 0.95;  // 5%
+    const discount30 = 0.90; // 10%
+    const discount365 = 0.80; // 20%
+
+    // Расчет с округлением до целого числа
+    let price7 = Math.round(basePrice * 7 * discount7);
+    let price30 = Math.round(basePrice * 30 * discount30);
+    let price365 = Math.round(basePrice * 365 * discount365);
+
+    // Автозаполнение полей
+    $('#Price7Days').val(price7);
+    $('#Price30Days').val(price30);
+    $('#Price365Days').val(price365);
+    } else {
+    // Если базовое поле очищено, обнуляем остальные
+    $('#Price7Days').val(0);
+    $('#Price30Days').val(0);
+    $('#Price365Days').val(0);
+    }
+    });
+    });
+</script>
